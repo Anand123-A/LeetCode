@@ -1,4 +1,4 @@
-// 11 ms | 21.2 MB
+// 13 ms | 21.1 MB
 class Solution:
     def sortedSquares(self, nums: list[int]) -> list[int]:
         n =  len(nums)
