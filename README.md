@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 12 (Easy: 9, Medium: 2, Hard: 1)
+Solved: 13 (Easy: 10, Medium: 2, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -17,4 +17,5 @@ Solved: 12 (Easy: 9, Medium: 2, Hard: 1)
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-11 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-11 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
+| 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
