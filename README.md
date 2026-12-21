@@ -15,8 +15,8 @@ Solved: 14 (Easy: 10, Medium: 3, Hard: 1)
 | 191 | [Number of 1 Bits](191-number-of-1-bits/) | Easy | 2026-12-21 |
 | 2798 | [Number of Employees Who Met the Target](2798-number-of-employees-who-met-the-target/) | Easy | 2026-12-21 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-21 |
+| 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-21 |
 | 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-21 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-21 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-21 |
-| 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-21 |
 <!-- LEETHUB:TABLE:END -->
