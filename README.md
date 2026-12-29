@@ -5,6 +5,7 @@ Solved: 17 (Easy: 10, Medium: 6, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
+| 948 | [Bag of Tokens](948-bag-of-tokens/) | Medium | 2026-12-29 |
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-29 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-29 |
 | 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude/) | Easy | 2026-12-29 |
@@ -21,5 +22,4 @@ Solved: 17 (Easy: 10, Medium: 6, Hard: 1)
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-29 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-29 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-29 |
-| 948 | [Bag of Tokens](948-bag-of-tokens/) | Medium | 2026-12-29 |
 <!-- LEETHUB:TABLE:END -->
