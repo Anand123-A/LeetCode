@@ -16,8 +16,8 @@ Solved: 15 (Easy: 10, Medium: 4, Hard: 1)
 | 2798 | [Number of Employees Who Met the Target](2798-number-of-employees-who-met-the-target/) | Easy | 2026-12-29 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-29 |
 | 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-29 |
+| 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-29 |
 | 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-29 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-29 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-29 |
-| 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-29 |
 <!-- LEETHUB:TABLE:END -->
