@@ -1,4 +1,4 @@
-// 0 ms | 19.5 MB
+// 0 ms | 19.3 MB
 class Solution:
     def search(self, nums: list[int], target: int) -> int:
         left = 0
