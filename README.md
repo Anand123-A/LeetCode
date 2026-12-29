@@ -18,7 +18,7 @@ Solved: 16 (Easy: 10, Medium: 5, Hard: 1)
 | 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-29 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-29 |
 | 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-29 |
+| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-29 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-29 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-29 |
-| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-29 |
 <!-- LEETHUB:TABLE:END -->
