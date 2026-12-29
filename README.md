@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 19 (Easy: 11, Medium: 7, Hard: 1)
+Solved: 20 (Easy: 12, Medium: 7, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -24,4 +24,5 @@ Solved: 19 (Easy: 11, Medium: 7, Hard: 1)
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-29 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-29 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-29 |
+| 744 | [Find Smallest Letter Greater Than Target](744-find-smallest-letter-greater-than-target/) | Easy | 2026-12-29 |
 <!-- LEETHUB:TABLE:END -->
