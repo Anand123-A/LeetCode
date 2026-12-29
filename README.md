@@ -18,10 +18,10 @@ Solved: 19 (Easy: 11, Medium: 7, Hard: 1)
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-29 |
 | 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-29 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-29 |
+| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-29 |
 | 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-29 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-29 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-29 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-29 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-29 |
-| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-29 |
 <!-- LEETHUB:TABLE:END -->
