@@ -8,6 +8,7 @@ Solved: 20 (Easy: 12, Medium: 7, Hard: 1)
 | 948 | [Bag of Tokens](948-bag-of-tokens/) | Medium | 2026-12-29 |
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-29 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-29 |
+| 744 | [Find Smallest Letter Greater Than Target](744-find-smallest-letter-greater-than-target/) | Easy | 2026-12-29 |
 | 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude/) | Easy | 2026-12-29 |
 | 860 | [Lemonade Change](860-lemonade-change/) | Easy | 2026-12-29 |
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-29 |
@@ -24,5 +25,4 @@ Solved: 20 (Easy: 12, Medium: 7, Hard: 1)
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-29 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-29 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-29 |
-| 744 | [Find Smallest Letter Greater Than Target](744-find-smallest-letter-greater-than-target/) | Easy | 2026-12-29 |
 <!-- LEETHUB:TABLE:END -->
