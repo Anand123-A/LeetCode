@@ -24,10 +24,10 @@ Solved: 25 (Easy: 13, Medium: 11, Hard: 1)
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-30 |
 | 74 | [Search a 2D Matrix](74-search-a-2d-matrix/) | Medium | 2026-12-30 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-30 |
+| 540 | [Single Element in a Sorted Array](540-single-element-in-a-sorted-array/) | Medium | 2026-12-30 |
 | 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-30 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-30 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-30 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-30 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-30 |
-| 540 | [Single Element in a Sorted Array](540-single-element-in-a-sorted-array/) | Medium | 2026-12-30 |
 <!-- LEETHUB:TABLE:END -->
