@@ -1,28 +1,29 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 20 (Easy: 12, Medium: 7, Hard: 1)
+Solved: 21 (Easy: 12, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
-| 948 | [Bag of Tokens](948-bag-of-tokens/) | Medium | 2026-12-29 |
-| 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-29 |
-| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-29 |
-| 744 | [Find Smallest Letter Greater Than Target](744-find-smallest-letter-greater-than-target/) | Easy | 2026-12-29 |
-| 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude/) | Easy | 2026-12-29 |
-| 860 | [Lemonade Change](860-lemonade-change/) | Easy | 2026-12-29 |
-| 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-29 |
-| 4 | [Median of Two Sorted Arrays](4-median-of-two-sorted-arrays/) | Hard | 2026-12-29 |
-| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-29 |
-| 191 | [Number of 1 Bits](191-number-of-1-bits/) | Easy | 2026-12-29 |
-| 2798 | [Number of Employees Who Met the Target](2798-number-of-employees-who-met-the-target/) | Easy | 2026-12-29 |
-| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-29 |
-| 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-29 |
-| 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-29 |
-| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-29 |
-| 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-29 |
-| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-29 |
-| 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-29 |
-| 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-29 |
-| 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-29 |
+| 948 | [Bag of Tokens](948-bag-of-tokens/) | Medium | 2026-12-30 |
+| 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-30 |
+| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-30 |
+| 744 | [Find Smallest Letter Greater Than Target](744-find-smallest-letter-greater-than-target/) | Easy | 2026-12-30 |
+| 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude/) | Easy | 2026-12-30 |
+| 860 | [Lemonade Change](860-lemonade-change/) | Easy | 2026-12-30 |
+| 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-30 |
+| 4 | [Median of Two Sorted Arrays](4-median-of-two-sorted-arrays/) | Hard | 2026-12-30 |
+| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-30 |
+| 191 | [Number of 1 Bits](191-number-of-1-bits/) | Easy | 2026-12-30 |
+| 2798 | [Number of Employees Who Met the Target](2798-number-of-employees-who-met-the-target/) | Easy | 2026-12-30 |
+| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-30 |
+| 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-30 |
+| 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-30 |
+| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-30 |
+| 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2026-12-30 |
+| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-30 |
+| 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-30 |
+| 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-30 |
+| 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-30 |
+| 74 | [Search a 2D Matrix](74-search-a-2d-matrix/) | Medium | 2026-12-30 |
 <!-- LEETHUB:TABLE:END -->
