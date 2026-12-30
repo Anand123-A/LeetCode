@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 21 (Easy: 12, Medium: 8, Hard: 1)
+Solved: 22 (Easy: 13, Medium: 8, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -26,4 +26,5 @@ Solved: 21 (Easy: 12, Medium: 8, Hard: 1)
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-30 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-30 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-30 |
+| 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/) | Easy | 2026-12-30 |
 <!-- LEETHUB:TABLE:END -->
