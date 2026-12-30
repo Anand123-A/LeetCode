@@ -9,6 +9,7 @@ Solved: 23 (Easy: 13, Medium: 9, Hard: 1)
 | 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-30 |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/) | Easy | 2026-12-30 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-30 |
+| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-30 |
 | 744 | [Find Smallest Letter Greater Than Target](744-find-smallest-letter-greater-than-target/) | Easy | 2026-12-30 |
 | 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude/) | Easy | 2026-12-30 |
 | 860 | [Lemonade Change](860-lemonade-change/) | Easy | 2026-12-30 |
@@ -27,5 +28,4 @@ Solved: 23 (Easy: 13, Medium: 9, Hard: 1)
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-30 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-30 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-30 |
-| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-30 |
 <!-- LEETHUB:TABLE:END -->
