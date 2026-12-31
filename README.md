@@ -15,6 +15,7 @@ Solved: 26 (Easy: 14, Medium: 11, Hard: 1)
 | 875 | [Koko Eating Bananas](875-koko-eating-bananas/) | Medium | 2026-12-31 |
 | 860 | [Lemonade Change](860-lemonade-change/) | Easy | 2026-12-31 |
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-31 |
+| 1572 | [Matrix Diagonal Sum](1572-matrix-diagonal-sum/) | Easy | 2026-12-31 |
 | 4 | [Median of Two Sorted Arrays](4-median-of-two-sorted-arrays/) | Hard | 2026-12-31 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-31 |
 | 191 | [Number of 1 Bits](191-number-of-1-bits/) | Easy | 2026-12-31 |
@@ -30,5 +31,4 @@ Solved: 26 (Easy: 14, Medium: 11, Hard: 1)
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-31 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-31 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-12-31 |
-| 1572 | [Matrix Diagonal Sum](1572-matrix-diagonal-sum/) | Easy | 2026-12-31 |
 <!-- LEETHUB:TABLE:END -->
