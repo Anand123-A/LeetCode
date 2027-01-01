@@ -29,7 +29,7 @@ Solved: 27 (Easy: 15, Medium: 11, Hard: 1)
 | 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2027-01-01 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2027-01-01 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2027-01-01 |
+| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2027-01-01 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2027-01-01 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2027-01-01 |
-| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2027-01-01 |
 <!-- LEETHUB:TABLE:END -->
