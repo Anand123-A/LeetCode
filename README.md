@@ -12,6 +12,7 @@ Solved: 28 (Easy: 16, Medium: 11, Hard: 1)
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2027-01-01 |
 | 744 | [Find Smallest Letter Greater Than Target](744-find-smallest-letter-greater-than-target/) | Easy | 2027-01-01 |
 | 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude/) | Easy | 2027-01-01 |
+| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2027-01-01 |
 | 875 | [Koko Eating Bananas](875-koko-eating-bananas/) | Medium | 2027-01-01 |
 | 860 | [Lemonade Change](860-lemonade-change/) | Easy | 2027-01-01 |
 | 169 | [Majority Element](169-majority-element/) | Easy | 2027-01-01 |
@@ -32,5 +33,4 @@ Solved: 28 (Easy: 16, Medium: 11, Hard: 1)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2027-01-01 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2027-01-01 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2027-01-01 |
-| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2027-01-01 |
 <!-- LEETHUB:TABLE:END -->
