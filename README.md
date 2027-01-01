@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 27 (Easy: 15, Medium: 11, Hard: 1)
+Solved: 28 (Easy: 16, Medium: 11, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -32,4 +32,5 @@ Solved: 27 (Easy: 15, Medium: 11, Hard: 1)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2027-01-01 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2027-01-01 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2027-01-01 |
+| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2027-01-01 |
 <!-- LEETHUB:TABLE:END -->
