@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 28 (Easy: 16, Medium: 11, Hard: 1)
+Solved: 29 (Easy: 17, Medium: 11, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -33,4 +33,5 @@ Solved: 28 (Easy: 16, Medium: 11, Hard: 1)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2027-01-01 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2027-01-01 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2027-01-01 |
+| 3345 | [Smallest Divisible Digit Product I](3345-smallest-divisible-digit-product-i/) | Easy | 2027-01-01 |
 <!-- LEETHUB:TABLE:END -->
