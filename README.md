@@ -27,11 +27,11 @@ Solved: 29 (Easy: 17, Medium: 11, Hard: 1)
 | 74 | [Search a 2D Matrix](74-search-a-2d-matrix/) | Medium | 2027-01-01 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2027-01-01 |
 | 540 | [Single Element in a Sorted Array](540-single-element-in-a-sorted-array/) | Medium | 2027-01-01 |
+| 3345 | [Smallest Divisible Digit Product I](3345-smallest-divisible-digit-product-i/) | Easy | 2027-01-01 |
 | 905 | [Sort Array By Parity](905-sort-array-by-parity/) | Easy | 2027-01-01 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2027-01-01 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2027-01-01 |
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2027-01-01 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2027-01-01 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2027-01-01 |
-| 3345 | [Smallest Divisible Digit Product I](3345-smallest-divisible-digit-product-i/) | Easy | 2027-01-01 |
 <!-- LEETHUB:TABLE:END -->
